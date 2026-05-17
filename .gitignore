@@ -1,0 +1,31 @@
+# --- 依赖 ---
+node_modules/
+
+# --- 构建输出 ---
+.next/
+*.tsbuildinfo
+
+# --- 环境变量 (含敏感信息) ---
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# --- 锁文件 (避免锁定不一致) ---
+package-lock.json
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- 操作系统 ---
+.DS_Store
+Thumbs.db
+
+# --- Claude Code 内部数据 ---
+.claude/
+
+# --- Next.js 自动生成 (运行时重新生成) ---
+next-env.d.ts
